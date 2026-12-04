@@ -1,6 +1,6 @@
 /* Atıl Hukuk Hesaplama Araçları: çevrimdışı çalışma.
    Giriş sayfası ve şifreli içerik: önce ağdan (güncel sürüm), ağ yoksa saklanan kopya. Diğer dosyalar: önce saklanan kopya. */
-var SURUM = "ee2e5dbc80cc";
+var SURUM = "94c6cc86ad02";
 var ONBELLEK = "atil-hesaplama-v2";
 var IC = ["./", "icerik.json", "kilit.json", "manifest.webmanifest", "jspdf.umd.min.js", "jspdf.plugin.autotable.min.js", "icon-192.png", "icon-512.png", "apple-touch-icon.png", "favicon.png"];
 self.addEventListener("install", function (e) {
